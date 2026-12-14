@@ -1,0 +1,16 @@
+import TopBar from "../Components/TopBar.js";
+import TaskCard from "../Components/TaskCards.js";
+import AddTask from "../Components/AddTask.js";
+import Setting from "../Components/Setting.js";
+import Profile from "../Components/Profile.js";
+import Error from "../Components/Error.js";
+let components = document.getElementById('components');
+components.innerHTML = TopBar() + TaskCard() + Setting() + Profile() + AddTask() + Error('invlid input');
+import * as AppJs from "../source/App.js";
+AppJs.dialecticAddTask();
+AppJs.dialecticSetting();
+AppJs.dialecticProfile();
+AppJs.dialecticUserName();
+AppJs.dialecticAvatar();
+AppJs.creatTask();
+AppJs.dateNowShow();
