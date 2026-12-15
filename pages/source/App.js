@@ -53,12 +53,10 @@ export function dialecticSetting() {
       color = "#fae";
     } else if (color === "#fae") {
       color = "#aaf";
-    } else if (color === "#aaf") {
-      color = "#48f";
-    } else if (color === "#48f") {
-      color = "#f33";
-    } else if (color === "#f33") {
-      color = "#fa0";
+    }  else if (color === "#aaf") {
+      color = "#640";
+    } else if (color === "#640") {
+      color = "#80f";
     }
 
     document.documentElement.style.setProperty("--colors", color);
