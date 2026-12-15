@@ -45,9 +45,9 @@ export function dialecticSetting() {
   }
   document.getElementById("change-mode").addEventListener("click", () => {
     if (!color) {
-      color = "#80f";
+      color = "#84f";
     }
-    if (color === "#80f") {
+    if (color === "#84f") {
       color = "#fa0";
     } else if (color === "#fa0") {
       color = "#fae";
